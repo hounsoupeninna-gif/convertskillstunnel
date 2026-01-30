@@ -11,6 +11,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
   <!-- Styles -->
   <link rel="stylesheet" href="css/main.css">
 </head>
@@ -215,22 +218,31 @@
       </div>
 
       <!-- Message de préparation -->
-      <div class="alert alert--success mt-xl">
-        <h3 style="margin-bottom: var(--spacing-xs); font-size: var(--text-lg);">
-          🎯 Ce qui vous attend lors de l'audit
-        </h3>
+      <div class="alert alert--success mt-xl" style="border-left: 4px solid var(--color-accent);">
+        <div style="display: flex; align-items: center; gap: var(--spacing-sm); margin-bottom: var(--spacing-sm);">
+          <div style="background: linear-gradient(135deg, #2D6A4F 0%, #40916C 100%); width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+            <i data-lucide="target" style="width: 22px; height: 22px; color: white;"></i>
+          </div>
+          <h3 style="margin: 0; font-size: var(--text-lg);">
+            Ce qui vous attend lors de l'audit
+          </h3>
+        </div>
         <ul style="list-style: none; padding: 0; margin: var(--spacing-sm) 0 0 0;">
-          <li style="margin-bottom: var(--spacing-xs);">
-            ✅ Analyse détaillée de votre parcours LinkedIn → Email → Vente
+          <li style="margin-bottom: var(--spacing-sm); display: flex; align-items: start; gap: var(--spacing-xs);">
+            <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+            <span>Analyse détaillée de votre parcours LinkedIn → Email → Vente</span>
           </li>
-          <li style="margin-bottom: var(--spacing-xs);">
-            ✅ Identification des points de friction qui bloquent vos conversions
+          <li style="margin-bottom: var(--spacing-sm); display: flex; align-items: start; gap: var(--spacing-xs);">
+            <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+            <span>Identification des points de friction qui bloquent vos conversions</span>
           </li>
-          <li style="margin-bottom: var(--spacing-xs);">
-            ✅ Plan d'action concret et priorisé pour augmenter votre taux de conversion
+          <li style="margin-bottom: var(--spacing-sm); display: flex; align-items: start; gap: var(--spacing-xs);">
+            <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+            <span>Plan d'action concret et priorisé pour augmenter votre taux de conversion</span>
           </li>
-          <li>
-            ✅ Recommandations d'outils et d'automatisation adaptés à votre budget
+          <li style="display: flex; align-items: start; gap: var(--spacing-xs);">
+            <i data-lucide="check-circle" style="width: 20px; height: 20px; color: #2D6A4F; flex-shrink: 0; margin-top: 2px;"></i>
+            <span>Recommandations d'outils et d'automatisation adaptés à votre budget</span>
           </li>
         </ul>
       </div>
@@ -252,6 +264,11 @@
   <!-- Scripts -->
   <script src="js/validation.js"></script>
   <script src="js/main.js"></script>
+
+  <!-- Initialize Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
 
 </body>
 </html>
